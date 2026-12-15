@@ -74,3 +74,4 @@ Open the Licence Manager from the Filmlight menu, choose Release Seat, then sign
 Baselight and Filmlight are trademarks of Filmlight Ltd. Windows is a trademark of Microsoft Corporation. Baselight Editions is licensed, not sold, and requires a valid licence to run after the trial period.
 
 <!-- m:d099653258 -->
+
